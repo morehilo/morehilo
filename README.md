@@ -7,7 +7,7 @@
 **SOC Analyst L1 · Blue Team · DFIR**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-morehilo.github.io-2DD4BF?style=flat-square)](https://morehilo.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hilario-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hilario-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hilo-vargas/)
 [![Write-ups](https://img.shields.io/badge/Write--ups-6%20Sherlocks-0B1220?style=flat-square)](https://morehilo.github.io/)
 
 </div>
