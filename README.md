@@ -16,7 +16,7 @@
 
 ## 🔍 Sobre mí
 
-Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y estudiante del Curso de Especialización en Ciberseguridad de Entornos TIC (CETI). Estoy orientando mi carrera al **análisis de incidentes**: detección, triaje y documentación con evidencia, no con intuición.
+Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y estudiante en remoto del Curso de Especialización en Ciberseguridad de Entornos TIC (CETI). Estoy orientando mi carrera al **análisis de incidentes**: detección, triaje y documentación con evidencia, no con intuición.
 
 Documento cada investigación como si fuera un informe real: metodología, artefactos consultados, cronología del incidente en UTC y mapeo a MITRE ATT&CK.
 
